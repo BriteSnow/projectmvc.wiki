@@ -1,8 +1,12 @@
-# Intro
+## Intro
 
 ProjectMVC is a end-to-end sample cloud application developed to illustrate BriteSnow's best practices for high-velocity development for cloud and mobile application. 
 
-# BriteSnow's Dev Approach
+- [Approach](#britesnows-dev-approach)
+- [Tech Stack](#britesnows-tech-stack)
+- [[Dev Tools]]
+
+## BriteSnow's Dev Approach
 
 1. **Keep It Simple:** The first mantra of the BriteSnow's approach is to keep things as simple as possible. Thourough a project development complexity should be well understood and tightly controlled, and developers should be responsible to design their code to avoid **code explosion** at all price. 
 2. **Simple over Easy:** The BriteSnow's technical approach promotes simplicity over easyness and do not focus on what you can acheive in the first hour, but how efficient a team can be at developing a high-quality fully application is the shortest amount of time possible. In other word, it is ok for the developers to learn a little bit more things at the beginning to get started on the right track, rather than showing of what he or she managed to do in couple of hours with the latest all-in-one framework of the day.
@@ -11,7 +15,7 @@ ProjectMVC is a end-to-end sample cloud application developed to illustrate Brit
 5. **Know your stuff:** And last but not least, one of the most important aspect of programming for developer, is to know your stuff. If you code server Java, you need to know and learn Java, concurrency programming, HTTP, and if you do HTML5 on the client, you need to know the DOM, JavaScript, CSS, and HTML. Do **NOT** rely on a framework to completely abstract yourself from the environment on which you are writting on. 
 
 
-# BriteSnow's Tech Stack
+## BriteSnow's Tech Stack
 
 
 
