@@ -5,6 +5,8 @@ ProjectMVC is a end-to-end sample cloud application developed to illustrate Brit
 - [Approach](#britesnows-dev-approach)
 - [Tech Stack](#britesnows-tech-stack)
 - [[Dev Tools]]
+- [[Dev Setup]]
+- [[Design Tools]]
 
 ## BriteSnow's Dev Approach
 
