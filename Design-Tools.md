@@ -3,8 +3,9 @@ We have been using Omnigraffle and not we are mostly using Sketch 3.
 ## Sketch 3 resources
 
 - [Plugin Manager](http://sketchtoolbox.com/) 
-- Doc: 
+- Doc & Resources: 
     + [Great Sketch 3 Tutorials](https://www.youtube.com/playlist?list=PLLnpHn493BHE6UIsdKYlS5zu-ZYvx22CS)
+    + [Sketch App Sources](http://www.sketchappsources.com/)
 - UI Kits
     + [Foundation UI Kit](https://github.com/stephenway/sketch-foundation-kit)
     + [Bootstrap UI Kit](http://bootstrapuikit.com/)
