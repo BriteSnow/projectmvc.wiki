@@ -11,5 +11,5 @@ We have been using Omnigraffle and not we are mostly using Sketch 3.
     + [Bootstrap UI Kit](http://bootstrapuikit.com/)
 - Plugins
     + [Sketch Measure](https://github.com/utom/sketch-measure) A way to export with grid/annotations.
-    + [Sketch Story Exporter](https://github.com/BriteSnow/sketch-storyexporter)
+    + [Sketch Storyboard](https://github.com/BriteSnow/sketch-storyboard)
 - [Sketch Toolbox (plugin manager)](http://sketchtoolbox.com/)
