@@ -22,7 +22,7 @@ Here are some Sublime Text 3 plugins we use:
 
 All our Java project are based on maven. It's not the current cool-kid option, but it is the one that will get the best mileage for the amount of work put in. At BriteSnow, we think that sometime the process need to be adapted to mature tools or runtime, rather than always trying to rewriting tools that works well.  
 
-### Oracle java 8 SDK
+#### Oracle java 8 SDK
 
 While open JDK might work, we standardize dev and prod on Oracle Java 8 SDK. Note that the OpenJDK and Oracle JDK differences are becoming smaller by the years. 
 
