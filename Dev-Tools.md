@@ -22,9 +22,22 @@ Here are some Sublime Text 3 plugins we use:
 
 All our Java project are based on maven. It's not the current cool-kid option, but it is the one that will get the best mileage for the amount of work put in. At BriteSnow, we think that sometime the process need to be adapted to mature tools or runtime, rather than always trying to rewriting tools that works well.  
 
+#### Build: Node.js
+
+In addition to Maven, we use nodejs/gulp to compile/process the web assets (handlebar templates, postcss) as well as some devops task like "gulp recreateDb" which use the "vdev" nodejs module. 
+
+Few notes: 
+
+- Maven calls nodejs/gulp to process the web files on "mvn clean package"
+- During development, developers can type "gulp watch" which will watch each web asset folders and recompile live.
+- When setup as in this projectmvc project, developers can do "gulp recreateDb" to recreate the database in a consistent way. 
+
+
+
 #### Oracle java 8 SDK
 
 While open JDK might work, we standardize dev and prod on Oracle Java 8 SDK. Note that the OpenJDK and Oracle JDK differences are becoming smaller by the years. 
+
 
 #### SCM: Git
 
@@ -41,4 +54,3 @@ Github issue tracking simplicity, flexibility (with images and label), and tight
 #### Command Lines
 
 Especially true on Mac, learning the command line for tools like git and postgres (psql), is never a wasted time. Learn them, use them, and complement them with some GUI when convenient, but do not substitute a GUI for a tool CLI. 
-
