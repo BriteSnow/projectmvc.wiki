@@ -34,7 +34,7 @@ Few notes:
 
 IMPORTANT: Make sure that your npm version / 3.3.x and your node version is 5.x.. (stable)
 
-*Updating node*
+**Updating node**
 ```
 node -v
 # Clear NPM's cache:
@@ -46,7 +46,7 @@ sudo n stable
 ```
 as of Feb 14th 2016 ```node -v``` is ```v5.6.0```
 
-*Updating npm*
+**Updating npm**
 ```
 npm -v
 sudo npm install npm -g
