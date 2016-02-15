@@ -32,7 +32,7 @@ Few notes:
 - During development, developers can type "gulp watch" which will watch each web asset folders and recompile live.
 - When setup as in this projectmvc project, developers can do "gulp recreateDb" to recreate the database in a consistent way. 
 
-IMPORTANT: Make sure that your npm version / 3.3.x and your node version is 5.x.. (stable)
+IMPORTANT: Make sure that your npm and node versions are greater than the version below. 
 
 **Updating node**
 ```
@@ -44,7 +44,7 @@ sudo npm install -g n
 # Update node to the latest stable
 sudo n stable
 ```
-as of Feb 14th 2016 ```node -v``` is ```v5.6.0```
+as of Feb 14th 2016 ```node -v``` is ```v5.6.0```  
 
 **Updating npm**
 ```
