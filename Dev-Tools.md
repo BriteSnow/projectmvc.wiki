@@ -32,6 +32,28 @@ Few notes:
 - During development, developers can type "gulp watch" which will watch each web asset folders and recompile live.
 - When setup as in this projectmvc project, developers can do "gulp recreateDb" to recreate the database in a consistent way. 
 
+IMPORTANT: Make sure that your npm version / 3.3.x and your node version is 5.x.. (stable)
+
+*Updating node*
+```
+node -v
+# Clear NPM's cache:
+sudo npm cache clean -f 
+# Install a little helper called 'n'
+sudo npm install -g n   
+# Update node to the latest stable
+sudo n stable
+```
+as of Feb 14th 2016 ```node -v``` is ```v5.6.0```
+
+*Updating npm*
+```
+npm -v
+sudo npm install npm -g
+```
+as of Feb 14th 2016 ```npm -v``` is ```3.6.0```
+
+
 
 
 #### Oracle java 8 SDK
