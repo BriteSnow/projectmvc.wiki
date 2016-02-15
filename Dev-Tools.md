@@ -51,7 +51,7 @@ as of Feb 14th 2016 ```node -v``` is ```v5.6.0```
 npm -v
 sudo npm install npm -g
 ```
-as of Feb 14th 2016 ```npm -v``` is ```3.6.0```
+as of Feb 14th 2016 ```npm -v``` is ```3.7.2```
 
 
 
